@@ -1,0 +1,33 @@
+{
+ "repo": "3700-open-canada-ca-apis-for-agents-by-agentpopulation",
+ "title": "open.canada.ca API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 3722,
+ "unique_urls": 3722,
+ "services": 1,
+ "formats": {
+  "json": 3720,
+  "geojson": 2
+ },
+ "categories": {
+  "Government & Open Data": 3722
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-16"
+ },
+ "selection_rule": "rows of one service, `open.canada.ca` (https://open.canada.ca); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/open_canada_ca_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 3722
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
